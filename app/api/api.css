@@ -28,9 +28,9 @@ body::before{
 p{
     box-shadow: 0px 0px 20px 0px #093fd3;
     background: #0c0725;
-    width: 300px;
-    height: 300px;
-    max-width: 100%;
+    width: 250px;
+    height: 250px;
+    max-width: 90%;
     margin: 7px;
     display: inline-block;
     vertical-align: top;
@@ -82,7 +82,7 @@ button:hover{
     cursor: pointer;
     background: #00e1ffc9;
 }
-@media(max-width: 600px)
+@media(max-width: 541px)
 {
     .parent{
         margin-top: 40px;
@@ -104,12 +104,25 @@ button:hover{
         font-size: 15px;
     }
 }
-/* @media((min-width: 620px) and (max-width:640px)){
-    input{
+
+@media screen and (max-width:542px){
+    .parent{
+        margin-top: 40px;
+        padding-top: 30px;
+    }
+    .text{
         width: 100%;
+        padding: 15px;
+        margin-top: 25px;
+        position: relative;
     }
     button{
         position: absolute;
-        right: 36px;
+        right: 20px;
+        bottom: 21px;
     }
-} */
+    input{
+        width: 100%;
+        font-size: 15px;
+    }
+}
